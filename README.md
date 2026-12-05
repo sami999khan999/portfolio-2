@@ -1,83 +1,71 @@
 <div align="center">
 
-# Sami Khan — Portfolio
+<img src="public/logo.svg" width="96" alt="">
 
-**A personal developer portfolio built with Next.js, Tailwind CSS and shadcn/ui, with a light and a dark theme.**
+# Sami Khan, Portfolio
 
-![Next.js](https://img.shields.io/badge/Next.js-14.1-black?logo=nextdotjs)
-![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-0055FF?logo=framer&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)
+**My developer portfolio, in a light and a dark theme.**
+
+A home page that introduces me, my skills and recent work, a projects page filtered by category, and a contact form that sends email straight from the browser. Next.js with Tailwind CSS and shadcn/ui.
+
+![Next.js](https://img.shields.io/badge/Next.js-14-1a1b26?style=for-the-badge&logo=nextdotjs&logoColor=c0caf5&labelColor=292e42) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-shadcn-1a1b26?style=for-the-badge&logo=tailwindcss&logoColor=7dcfff&labelColor=292e42) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-1a1b26?style=for-the-badge&logo=framer&logoColor=bb9af7&labelColor=292e42) ![EmailJS](https://img.shields.io/badge/EmailJS-contact-1a1b26?style=for-the-badge&labelColor=292e42)
+
+<sub>One of my portfolios &nbsp;·&nbsp; **portfolio-2** (this repo) &nbsp;·&nbsp; [portfolio-3](https://github.com/sami999khan999/portfolio-3) &nbsp;·&nbsp; [portfolio-os](https://github.com/sami999khan999/portfolio-os)</sub>
+
+[**Live demo**](https://sami-portfolio-two.vercel.app) &nbsp;·&nbsp; [**Features**](#features) &nbsp;·&nbsp; [**Getting started**](#getting-started) &nbsp;·&nbsp; [**Development**](#development)
 
 </div>
 
----
+<p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
-## About
+<h3 align="center">Features</h3>
+<p align="center">Three pages, all content in one file.</p>
 
-My personal portfolio site: a home page that introduces me, my skills and recent work, a filterable projects page, and a contact page whose form sends email straight from the browser through EmailJS. It uses the Next.js App Router, shadcn/ui components on Radix UI, and scroll and page-transition animations.
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><b>Home</b><br><sub>A hero with my resume, count-up badges, an about section with tabs, recent work and services.</sub></td>
+    <td width="33%" align="center" valign="top"><b>Projects</b><br><sub>Every project as a card, filtered by tabs: all, Next.js, React.</sub></td>
+    <td width="33%" align="center" valign="top"><b>Contact</b><br><sub>A form sent with EmailJS, with toasts for success or failure.</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><b>Light and dark</b><br><sub>A theme toggle in the header, with next-themes.</sub></td>
+    <td align="center" valign="top"><b>Motion</b><br><sub>Scroll animations, page fades, a scroll-progress bar and an animated active link.</sub></td>
+    <td align="center" valign="top"><b>Content in one place</b><br><sub>Info, skills, services, projects and links all in <code>lib/data.js</code>.</sub></td>
+  </tr>
+</table>
 
-## Features
+<p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
-- **Home** (`app/page.jsx`) — Hero with a resume download and social links, animated count-up badges, an About section with tabs (Personal Info, Qualification, Skills), a Swiper carousel of the latest projects, a Services section and a call to action.
-- **Projects** (`app/projects/page.jsx`) — every project as a card, filtered by category with tabs ("all projects", Next js, React).
-- **Contact** (`app/contact/page.jsx`) — contact details and a form (name, email, message) sent with `@emailjs/browser`, with toast notifications for success or failure.
-- **Light / dark theme** — `next-themes` with a toggle in the header.
-- **Navigation** — sticky header that changes on scroll, animated underline on the active link (Framer Motion), and a slide-in sheet menu on mobile.
-- **Animations** — AOS scroll animations, a fade-in page transition and a scroll-progress bar on the right edge (`app/template.jsx`, `hooks/useScrollProgress.jsx`), and a top loading bar (`nextjs-toploader`).
-- **Content in one place** — personal info, qualifications, skills, services, projects and social links all live in `lib/data.js`.
+<h3 align="center">Getting started</h3>
+<p align="center">No environment variables needed.</p>
 
-## Tech stack
-
-| Layer | Technology |
-|---|---|
-| Framework | Next.js 14 (App Router), React 18 |
-| Styling | Tailwind CSS 3, `tailwindcss-animate` |
-| UI components | shadcn/ui on Radix UI (dialog/sheet, tabs, label, slot), lucide-react, react-icons |
-| Animation | Framer Motion, AOS, react-countup, Swiper |
-| Forms | EmailJS (react-hook-form and zod are installed) |
-| Theming | next-themes |
-| Notifications | react-hot-toast |
-| Font | Outfit (`next/font/google`) |
-
-## Project structure
-
-```text
-portfolio_2/
-├── app/
-│   ├── layout.jsx         # theme provider, header, footer, toaster, top loader
-│   ├── template.jsx       # page fade-in and scroll-progress bar
-│   ├── page.jsx           # home page sections
-│   ├── projects/page.jsx  # filterable project grid
-│   └── contact/page.jsx   # contact details and form
-├── components/            # Hero, About, Work, Services, Cta, Form, Nav, …
-│   └── ui/                # shadcn/ui components
-├── hooks/useScrollProgress.jsx
-├── lib/data.js            # all site content (skills, projects, socials…)
-└── public/                # images, icons and the resume PDF
-```
-
-## Getting started
-
-**Prerequisites:** Node.js 18+ and npm.
-
-```bash
-git clone https://github.com/sami999khan999/portfolio.git
-cd portfolio
+```sh
+git clone https://github.com/sami999khan999/portfolio-2.git
+cd portfolio-2
 npm install
-npm run dev        # http://localhost:3000
+npm run dev          # http://localhost:3000
 ```
 
-Build and run for production:
+<p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
-```bash
-npm run build
-npm start
+<h3 align="center">Development</h3>
+<p align="center">The commands, and where things are.</p>
+
+```sh
+npm run dev      # dev server
+npm run build    # production build
+npm run lint     # ESLint
 ```
 
-No environment variables are needed. The EmailJS service, template and public key are set inside `components/Form.jsx`: change them there to send the contact form to your own EmailJS account. To make the site your own, edit `lib/data.js` and the images in `public/`.
+```
+app/             home, projects, contact, the page transition
+components/      hero, about, work, services, nav, form, theme toggle
+lib/data.js      everything the pages show
+public/          images and the resume
+```
 
-## Status
+<p align="center"><img src="docs/readme/divider.svg" width="100%" height="48" alt=""></p>
 
-Finished personal portfolio. The Reviews section exists (`components/Reviews.jsx`) but is turned off on the home page, and some texts (contact page intro, hero description) are still placeholder copy.
+<h3 align="center">Sami Khan, Portfolio</h3>
+<p align="center"><a href="#sami-khan-portfolio">Back to top</a> &nbsp;·&nbsp; <a href="https://sami-portfolio-two.vercel.app">Live demo</a></p>
+<p align="center"><sub>Made by <a href="https://github.com/sami999khan999">sami999khan999</a></sub></p>
